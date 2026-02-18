@@ -1,0 +1,97 @@
+{
+    "posts": [
+        {
+            "id": "1",
+            "title": "a title",
+            "views": 100
+        },
+        {
+            "id": "2",
+            "title": "another title",
+            "views": 200
+        }
+    ],
+    "comments": [
+        {
+            "id": "1",
+            "text": "a comment about post 1",
+            "postId": "1"
+        },
+        {
+            "id": "2",
+            "text": "another comment about post 1",
+            "postId": "1"
+        }
+    ],
+    "profile": {
+        "name": "typicode"
+    },
+    "products": [
+        {
+            "id": "1",
+            "name": "Apple iPhone 15 Pro",
+            "brand": "Apple",
+            "category": "Smartphone",
+            "price": 999,
+            "stock": 80,
+            "rating": 4.7,
+            "releaseDate": "2023-09-22",
+            "imageUrl": "https://img.freepik.com/free-photo/elegant-smartphone-composition_23-2149437107.jpg"
+        },
+        {
+            "id": "2",
+            "name": "Samsung Galaxy S24 Ultra",
+            "brand": "Samsung",
+            "category": "Smartphone",
+            "price": 1199,
+            "stock": 120,
+            "rating": 4.6,
+            "releaseDate": "2024-01-17",
+            "imageUrl": "https://img.freepik.com/premium-psd/galaxy-s24-ultra-with-dynamic-shapes-mockup_1332-61100.jpg"
+        },
+        {
+            "id": "3",
+            "name": "Sony WH-1000XM5 Headphones",
+            "brand": "Sony",
+            "category": "Headphones",
+            "price": 399,
+            "stock": 200,
+            "rating": 4.8,
+            "releaseDate": "2022-05-20",
+            "imageUrl": "https://img.freepik.com/free-photo/music-arrangement-with-black-headphones_23-2148785720.jpg"
+        },
+        {
+            "id": "4",
+            "name": "Dell XPS 15 Laptop",
+            "brand": "Dell",
+            "category": "Laptop",
+            "price": 1499,
+            "stock": 60,
+            "rating": 4.5,
+            "releaseDate": "2023-06-15",
+            "imageUrl": "https://img.freepik.com/free-photo/halfclosed-laptop-wooden-table-screen-glows-with-colors_169016-33669.jpg"
+        },
+        {
+            "id": "5",
+            "name": "Canon EOS R7 Camera",
+            "brand": "Canon",
+            "category": "Camera",
+            "price": 1399,
+            "stock": 90,
+            "rating": 4.6,
+            "releaseDate": "2022-06-23",
+            "imageUrl": "https://img.freepik.com/free-photo/photo-camera-still-life_23-2150630955.jpg"
+        },
+        {
+            "id": "6",
+            "name": "Apple Watch Series 9",
+            "brand": "Apple",
+            "category": "Smartwatch",
+            "price": 399,
+            "stock": 150,
+            "rating": 4.7,
+            "releaseDate": "2023-09-22",
+            "imageUrl": "https://img.freepik.com/free-psd/apple-watch-series-9-mockup_1332-60598.jpg"
+        }
+    ]
+}
