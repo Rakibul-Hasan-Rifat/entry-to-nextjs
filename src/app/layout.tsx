@@ -29,7 +29,7 @@ export default function RootLayout({
         className={`max-w-5xl mx-auto ${geistMono.className} ${geistMono.variable} antialiased`}
       >
         <Navbar />
-        <main className="my-8 px-6 border">
+        <main className="my-8 px-6">
           {children}
         </main>
       </body>
